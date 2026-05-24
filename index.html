@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Trusted Halal</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+        <div class="logo">Trusted Halal</div>
+
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#comparison">Comparison</a></li>
+            <li><a href="#statistics">Statistics</a></li>
+            <li><a href="#timeline">Timeline</a></li>
+        </ul>
+
+        <button id="darkModeBtn">🌙</button>
+    </nav>
+
+    <!-- HERO -->
+
+    <header class="hero">
+
+        <div class="overlay"></div>
+
+        <div class="hero-content" data-aos="fade-up">
+            <h1>Trusted Halal</h1>
+
+            <p>Know Your Certification</p>
+
+            <a href="#about" class="btn">
+                Explore More
+            </a>
+        </div>
+
+    </header>
+
+    <!-- ABOUT -->
+
+    <section id="about" data-aos="fade-right">
+
+        <h2>What is Halal Certification?</h2>
+
+        <p>
+            Halal certification ensures that food, products,
+            and services comply with Islamic principles.
+            It builds trust among Muslim consumers worldwide.
+        </p>
+
+    </section>
+
+    <!-- WHY IMPORTANT -->
+
+    <section class="importance">
+
+        <h2 data-aos="fade-up">
+            Why Trusted Halal Certification Matters
+        </h2>
+
+        <div class="card-container">
+
+            <div class="card" data-aos="zoom-in">
+                <h3>Consumer Trust</h3>
+                <p>Consumers feel confident purchasing halal-certified products.</p>
+            </div>
+
+            <div class="card" data-aos="zoom-in">
+                <h3>Food Safety</h3>
+                <p>Certification includes hygiene and quality control.</p>
+            </div>
+
+            <div class="card" data-aos="zoom-in">
+                <h3>Global Trade</h3>
+                <p>Halal certification helps countries export internationally.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- COMPARISON -->
+
+    <section id="comparison">
+
+        <h2 data-aos="fade-up">
+            Global Halal Certification Comparison
+        </h2>
+
+        <div class="country-grid">
+
+            <div class="country-card" data-aos="flip-left">
+
+                <img src="images/jakim.png" alt="JAKIM">
+
+                <h3>Malaysia 🇲🇾</h3>
+
+                <p><strong>Authority:</strong> JAKIM</p>
+
+                <ul>
+                    <li>Globally recognized</li>
+                    <li>Strict halal audits</li>
+                    <li>Supply chain monitoring</li>
+                </ul>
+
+            </div>
+
+            <div class="country-card" data-aos="flip-left">
+
+                <img src="images/muis.png" alt="MUIS">
+
+                <h3>Singapore 🇸🇬</h3>
+
+                <p><strong>Authority:</strong> MUIS</p>
+
+                <ul>
+                    <li>Efficient system</li>
+                    <li>Transparent certification</li>
+                    <li>Strong digital services</li>
+                </ul>
+
+            </div>
+
+            <div class="country-card" data-aos="flip-left">
+
+                <img src="images/bpjph.png" alt="BPJPH">
+
+                <h3>Indonesia 🇮🇩</h3>
+
+                <p><strong>Authority:</strong> BPJPH</p>
+
+                <ul>
+                    <li>Mandatory halal law</li>
+                    <li>Large halal market</li>
+                    <li>Growing international influence</li>
+                </ul>
+
+            </div>
+
+            <div class="country-card" data-aos="flip-left">
+
+                <img src="images/uae.png" alt="UAE">
+
+                <h3>UAE 🇦🇪</h3>
+
+                <p><strong>Authority:</strong> EIAC</p>
+
+                <ul>
+                    <li>Trade-focused</li>
+                    <li>International halal hub</li>
+                    <li>Modern halal infrastructure</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- STATISTICS -->
+
+    <section id="statistics">
+
+        <h2 data-aos="fade-up">
+            Global Halal Industry Statistics
+        </h2>
+
+        <div class="stats">
+
+            <div class="stat-box">
+                <h3 id="marketCounter">0</h3>
+                <p>Trillion USD Market</p>
+            </div>
+
+            <div class="stat-box">
+                <h3 id="populationCounter">0</h3>
+                <p>Billion Muslim Population</p>
+            </div>
+
+            <div class="stat-box">
+                <h3 id="countriesCounter">0</h3>
+                <p>Countries Using Halal Certification</p>
+            </div>
+
+        </div>
+
+        <canvas id="halalChart"></canvas>
+
+    </section>
+
+    <!-- TIMELINE -->
+
+    <section id="timeline">
+
+        <h2 data-aos="fade-up">Malaysia Halal Timeline</h2>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <h3>1974</h3>
+                <p>Early halal governance initiatives.</p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>1994</h3>
+                <p>JAKIM officially established.</p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>2000s</h3>
+                <p>Malaysia recognized globally as halal hub.</p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>Today</h3>
+                <p>Malaysia remains one of the most trusted halal systems.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FAQ -->
+
+    <section class="faq">
+
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Why is halal certification important?
+            </button>
+
+            <div class="faq-answer">
+                It ensures food and products comply with Islamic principles.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Why is Malaysia trusted globally?
+            </button>
+
+            <div class="faq-answer">
+                Malaysia uses strict audits and internationally recognized standards.
+            </div>
+        </div>
+
+    </section>
+
+    <!-- CONCLUSION -->
+
+    <section class="conclusion">
+
+        <h2>Conclusion</h2>
+
+        <p>
+            Malaysia’s halal certification system is one of the most trusted globally.
+            Comparing different certification systems helps consumers better understand
+            halal integrity, safety, and global trade importance.
+        </p>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+        <p>Halal Fundamental Presentation | Group Project</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+    <!-- AOS -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script>
+        AOS.init();
+    </script>
+
+</body>
+</html>
